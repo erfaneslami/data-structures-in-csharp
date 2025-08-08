@@ -1,0 +1,6 @@
+﻿services:
+  datastructures:
+    image: datastructures
+    build:
+      context: .
+      dockerfile: DataStructures/Dockerfile
